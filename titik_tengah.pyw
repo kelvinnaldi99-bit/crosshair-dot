@@ -1,5 +1,18 @@
+# ==============================================================================
+# Project     : crosshair-dot (Titik Tengah Layar)
+# Author      : Projek X (https://github.com/kelvinnaldi99-bit)
+# Copyright   : (c) 2026 Projek X. All Rights Reserved.
+# License     : Proprietary — Dilarang menyalin, memodifikasi, atau
+#               mendistribusikan ulang kode ini tanpa izin tertulis dari pemilik.
+# ==============================================================================
+
 import ctypes
 import tkinter as tk
+
+__author__ = "Projek X"
+__copyright__ = "Copyright (c) 2026 Projek X. All Rights Reserved."
+__license__ = "Proprietary - All Rights Reserved"
+__version__ = "1.0.0"
 
 # --- Pengaturan Awal ---
 UKURAN_TITIK = 6  # Diameter titik (pixel)
@@ -17,7 +30,7 @@ indeks_warna = 0
 resolusi_terakhir = (0, 0)
 titik_aktif = False  # Mulai dalam keadaan MATI / STANDBY
 
-# Setup Window
+# --- Setup Window ---
 root = tk.Tk()
 root.overrideredirect(True)
 root.attributes("-topmost", True)
